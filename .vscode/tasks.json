@@ -1,0 +1,9 @@
+"args": [
+    "-std=c++11",
+    "-Wall",
+    "-Wextra",
+    "-g3",
+    "${file}",
+    "-o",
+    "${fileDirname}\\output\\${fileBasenameNoExtension}.exe"
+]
