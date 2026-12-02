@@ -6,12 +6,18 @@
 
 <item itemtype="Resistor" CircId="Resistor-8" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-540,40" rotation="0" hflip="1" vflip="1" label="Resistor-8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
 
-<item itemtype="Led" CircId="Led-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-508,68" rotation="90" hflip="1" vflip="1" label="Led-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+<item itemtype="Led" CircId="Led-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-508,68" rotation="90" hflip="1" vflip="1" label="Led-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="false" Threshold="1.8 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Oscope" CircId="Oscope-10" mainComp="false" Show_id="false" Show_Val="false" Pos="-384,56" rotation="0" hflip="1" vflip="1" label="Oscope-10" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TestTime="0 ns" DoTest="false" TimDiv="1625046193422" TimPos="7360746686774,7360746686774,7360746686774,7360746686774," VolDiv="0.675357,0.675357,0.675357,0.675357," Tunnels=",,,," Trigger="4" Filter="0.1 V" AutoSC="4" Tracks="1" HideCh="false,false,false,false," VolPos="0,0,0,0," />
 
 <item itemtype="Connector" uid="Connector-1" startpinid="devkitC-1-G22" endpinid="Resistor-8-lPin" pointList="-576,40,-556,40" />
 
 <item itemtype="Connector" uid="Connector-2" startpinid="Resistor-8-rPin" endpinid="Led-9-lPin" pointList="-524,40,-508,40,-508,52" />
 
 <item itemtype="Connector" uid="Connector-3" startpinid="Led-9-rPin" endpinid="devkitC-1-GND2" pointList="-508,84,-552,84,-552,72,-576,72" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="Oscope-10-Pin0" endpinid="devkitC-1-G25" pointList="-472,8,-504,8,-504,-36,-692,-36,-692,88,-664,88" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="Oscope-10-Pin1" endpinid="devkitC-1-G26" pointList="-472,40,-472,36,-516,36,-516,-44,-712,-44,-712,96,-664,96" />
 
 </circuit>
