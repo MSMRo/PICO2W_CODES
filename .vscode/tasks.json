@@ -1,9 +1,9 @@
 "args": [
-    "-std=c++11",
+    "-std=c99",
     "-Wall",
     "-Wextra",
     "-g3",
     "${file}",
     "-o",
-    "${fileDirname}\\output\\${fileBasenameNoExtension}.exe"
+    "${fileDirname}\\${fileBasenameNoExtension}.exe"
 ]
